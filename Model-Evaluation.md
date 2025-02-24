@@ -1,0 +1,9 @@
+As noted in the prior section, root mean squared error (RMSE) and mean absolute error (MAE) were used to evaluate the model’s error performance, while precision, recall, and F1-score were used to evaluate accuracy. RMSE takes the testing dataset as the actual ratings and the model output data as the predicted ratings, then measures the square root of the average squared differences between the two. MAE calculates the average absolute error between the two datasets. Thus, both metrics measure the error between the model’s prediction and the test data.
+
+Precision is a metric that measures the accuracy of positive predictions. Recall measures how well a model identifies all positive instances. F1-score is the harmonic mean of the two. Since “correct” prediction is a binary value—like or dislike—the ratings were demarcated into binary classifications with a threshold of 3 or greater on a 5-point rating scale. Thus, if a user rates a book as a 4/5, its binary classification is set to “like.” Consider the confusion matrix below, which visualizes the model’s accuracy. 
+
+![image](https://github.com/user-attachments/assets/87a314f3-34d0-4f4c-b4ea-37f45a522498)
+
+Based on these results, there were a total of 71,106 predictions. 61,363 of those predictions were accurate “like” predictions (true positives, TP), 2,552 were accurate “dislike” predictions (true negatives, TN), 5,620 were incorrect “like” predictions (false positives, FP), and 1,571 were incorrect “dislike” predictions (false negatives, FN). Precision was calculated as TP/total “like” predictions, or 61,363 / (61,363 + 5620). The recall was calculated as TP / (TP + FN), or 61,363 /  (61,363 + 1,571). Finally, F1 score was calculated as 2TP /(2TP + FP + FN), or (2*61,363)/(2*61,363 + 5,620 + 1,571). See below for the evaluation metrics.  
+
+![image](https://github.com/user-attachments/assets/405e71ec-a7f9-4ca2-8c72-948dddb233aa)
