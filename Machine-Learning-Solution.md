@@ -1,7 +1,7 @@
 ## Rationale 
 The book recommendation system is a collaborative filtering model that utilize machine learning to provide personalized, dynamic book recommendations. Collaborative filtering uses data from a similar user to generate a recommendation for the user of interest. For example, if user A enjoyed the Harry Potter series and The Lord of the Rings trilogy, then if person B also enjoyed the Harry Potter series, they will likely enjoy The Lord of the Rings. 
 
-The recommendation system employed an unsupervised machine learning model called matrix factorization using the singular value decompression (SVD) technique to implement this filtering method. This technique decomposes or reduces the dimensionality of a matrix, capturing the essential features that reveal patterns in user-book interactions. 
+The recommendation system employed an unsupervised machine learning model called matrix factorization using the singular value decomposition (SVD) technique to implement this filtering method. This technique decomposes or reduces the dimensionality of a matrix, capturing the essential features that reveal patterns in user-book interactions. 
 
 Matrix factorization using SVD was chosen due to its demonstrated effectiveness in generating recommendations. Anwar, Siddiqui, and Sohail (2019) have described collaborative filtering methods as the most preferred technique for recommendation systems. The competing filtering technique, content-based filtering, suffers from limited content analysis and overspecialization, thus giving the preference to collaborative filtering methods. 
 
