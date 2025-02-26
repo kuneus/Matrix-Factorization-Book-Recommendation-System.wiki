@@ -1,5 +1,5 @@
 ## Rationale 
-The book recommendation system is a collaborative filtering model that utilize machine learning to provide personalized, dynamic book recommendations. Collaborative filtering uses data from a similar user to generate a recommendation for the user of interest. For example, if user A enjoyed the Harry Potter series and The Lord of the Rings trilogy, then if person B also enjoyed the Harry Potter series, they will likely enjoy The Lord of the Rings. 
+This book recommendation system is a collaborative filtering model that utilized machine learning to provide personalized, dynamic book recommendations. Collaborative filtering uses data from a similar user to generate a recommendation for the user of interest. For example, if user A enjoyed the Harry Potter series and The Lord of the Rings trilogy, then if person B also enjoyed the Harry Potter series, they will likely enjoy The Lord of the Rings. 
 
 The recommendation system employed an unsupervised machine learning model called matrix factorization using the singular value decomposition (SVD) technique to implement this filtering method. This technique decomposes or reduces the dimensionality of a matrix, capturing the essential features that reveal patterns in user-book interactions. 
 
@@ -18,7 +18,7 @@ Python’s Surprise library was used to develop this model’s SVD implementatio
 The implementation of the SVD-based model followed these steps:
 
 ### 1. Data preparation
-* After loading the dataset, the data was cleaned by dropping null values, duplicate values, and user ratings equivalent to zero. Since the rating values were text descriptions, null rating values were not captured as they were bypassed by the description “This user does not have any rating.” Thus, these values had to be manually dropped. 
+* After loading the dataset, the data was cleaned by dropping null values, duplicate values, and user ratings equivalent to zero. Since the rating values were text descriptions, null rating values were not captured as they were bypassed by the description “This user does not have any rating.” Thus, these values were manually dropped. 
 
 ![image](https://github.com/user-attachments/assets/7dce661c-2d86-49d4-80ba-dba4979bbd4e)
 
@@ -41,7 +41,7 @@ The implementation of the SVD-based model followed these steps:
 
 ### 3. Evaluation
 * The model’s performance was first measured using Root Mean Square Error (RMSE) and Mean Absolute Error (MAE) to evaluate the error.
-* Then precision, recall, and F1-score were measured to evaluate accuracy. The dataset was split into binary classifications of “like” and “dislike” to prepare the model for these metrics. To do this, a threshold user rating of at least three was determined to represent “like,” while ratings below it were labeled “dislike.” 
+* Then, precision, recall, and F1-score were measured to evaluate accuracy. The dataset was split into binary classifications of “like” and “dislike” to prepare the model for these metrics. To do this, a threshold user rating of at least 3 was determined to represent “like,” while ratings below it were labeled “dislike.” 
 * Using this threshold, precision, recall, and F1-score were evaluated. 
 
 ![image](https://github.com/user-attachments/assets/9e83629d-4ad3-4a38-a57b-f7f27119b5f6)
